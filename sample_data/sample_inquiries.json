@@ -1,0 +1,57 @@
+[
+  {
+    "id": "sample_01_quotation_request",
+    "scenario": "Quotation request (Commercial solar)",
+    "inquiry": "Hi, I'm Rahul from Mumbai. I'm looking for a solar installation for my commercial building. My budget is around ₹8 lakh, and I want to complete the installation within the next month. Please send me a quotation."
+  },
+  {
+    "id": "sample_02_high_intent_purchase",
+    "scenario": "High-intent purchase inquiry (Office IT hardware)",
+    "inquiry": "Hello, this is Ananya Verma, Procurement Lead at Verve Logistics in Bengaluru. We are ready to purchase 25 enterprise laptops and docking stations this week. Our approved budget is ₹18,50,000. Please reach me at ananya.verma@example.com or +91-9876543210 to finalize the order."
+  },
+  {
+    "id": "sample_03_urgent_requirement",
+    "scenario": "Urgent customer requirement (Cold-storage backup generator)",
+    "inquiry": "Urgent! Our cold-storage warehouse in Pune needs a 125 kVA diesel backup generator installed immediately (within 3 days). Budget is $22,000. Call Viktor Patel at +91-9820011223 or email viktor@example.org right away."
+  },
+  {
+    "id": "sample_04_missing_budget",
+    "scenario": "Inquiry without budget information (B2B CRM software)",
+    "inquiry": "Hi team, I'm Elena Rostova from Austin, TX. We need a multi-user CRM and ticketing platform for a 40-person sales team starting within the next three months. Could you share pricing tiers and implementation timelines? Contact: elena.r@example.com."
+  },
+  {
+    "id": "sample_05_missing_contact",
+    "scenario": "Inquiry without contact information (Packaging machinery)",
+    "inquiry": "Looking for an automated shrink-wrap packaging machine for our food processing unit in Surat. Budget is around ₹6.5 lakh and we want to deploy within one month."
+  },
+  {
+    "id": "sample_06_multi_product",
+    "scenario": "Inquiry with multiple product requirements (Warehouse fit-out)",
+    "inquiry": "Good afternoon, I'm Marcus Chen in Chicago (m.chen@example.com, 312-555-0194). We are outfitting a new fulfillment center and need heavy-duty pallet racking, 4 electric forklifts, and barcode inventory scanners. Total budget is roughly $95,000 with rollout planned in 2 months. Please send a combined quote."
+  },
+  {
+    "id": "sample_07_low_intent_general",
+    "scenario": "Low-intent general inquiry (Partnership / overview)",
+    "inquiry": "Hello, I came across your company website and wanted to learn more about what services you offer across India and whether you work with small startups. Thanks, Kiran (kiran@example.net)."
+  },
+  {
+    "id": "sample_08_support_request",
+    "scenario": "Support request (Existing equipment issue)",
+    "inquiry": "Hi support, our inverter unit installed last year (Serial #INV-4491) is showing an E04 grid voltage fault since this morning. Please send a technician to our Jaipur office. Reach me at +91-9811122334."
+  },
+  {
+    "id": "sample_09_long_term_purchase",
+    "scenario": "Long-term purchase inquiry (Annual fleet expansion)",
+    "inquiry": "Hi, I'm Priya Nair from Kochi (priya.nair@example.com). We are planning a fleet electrification project for next year (around 10-12 months out) and expect a budget near ₹45 lakh. Just gathering early vendor information for now."
+  },
+  {
+    "id": "sample_10_ambiguous_inquiry",
+    "scenario": "Ambiguous inquiry (Minimal details)",
+    "inquiry": "Hey, saw your listing. Can someone call me back about the pricing and details? Need something soon maybe."
+  },
+  {
+    "id": "sample_11_product_info",
+    "scenario": "Product information request (Industrial 3D printer)",
+    "inquiry": "Hello, I'm David Kim from Seattle (david.kim@example.com). Could you share the technical specs, build volume, and compatible resin materials for your ProForm industrial 3D printer?"
+  }
+]

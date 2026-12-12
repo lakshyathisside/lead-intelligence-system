@@ -1,0 +1,70 @@
+# Environment variables and secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# SQLite database files and journals
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.db-*
+data/*.sqlite-*
+data/*.sqlite3-*
+
+# Real customer inquiries, generated emails, and local data
+data/*.json
+data/*.csv
+data/*.txt
+!sample_data/sample_inquiries.json
+*followup*.txt
+drafts/
+emails/
+
+# Logs, temporary files, and backups
+*.log
+logs/
+tmp/
+temp/
+*.bak
+*.backup
+backups/
+*~
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Excluded documentation
+INTERVIEW_PREPARATION.md
